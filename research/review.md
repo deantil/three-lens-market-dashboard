@@ -1,14 +1,14 @@
 # Weekly paper strategy review
 
-Generated 2026-12-05T22:09:07.270808+00:00
+Generated 2026-12-13T05:49:29.046042+00:00
 Paper only. No strategy changes are applied automatically.
 
 | Period | Costs | Return % | Max DD % | Exit fills | SPY % |
 |---|---|---:|---:|---:|---:|
-| development | base | -1.192 | -1.784 | 6 | 12.42 |
-| development | stress | -1.756 | -2.01 | 6 | 11.971 |
-| holdout | base | -1.803 | -1.803 | 4 | 6.014 |
-| holdout | stress | -2.189 | -2.189 | 4 | 5.591 |
+| development | base | -1.192 | -1.784 | 6 | 12.219 |
+| development | stress | -1.756 | -2.01 | 6 | 11.771 |
+| holdout | base | -1.803 | -1.803 | 4 | 2.653 |
+| holdout | stress | -2.189 | -2.189 | 4 | 2.244 |
 
 Options: insufficient_data; 8600 archived observations; 0 filled exits.
 At least 25 exits across distinct trades and adequate regime coverage are needed before drawing conclusions.
@@ -25,7 +25,7 @@ At least 25 exits across distinct trades and adequate regime coverage are needed
 ## Candidate comparison (research only)
 | Rule | Dev return % | Dev exits | Holdout return % | Stress return % |
 |---|---:|---:|---:|---:|
-| volume_1.2 | -2.572 | 12 | -2.623 | -3.817 |
+| volume_1.2 | -2.358 | 11 | -2.361 | -3.486 |
 | deployed_volume_1.5 | -1.192 | 6 | -1.803 | -2.189 |
 | volume_2.0 | -0.453 | 1 | 0.0 | 0.0 |
 
