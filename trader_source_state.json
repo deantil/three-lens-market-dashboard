@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_run_utc": "2026-12-14T23:16:42.114564+00:00",
+  "last_run_utc": "2026-12-15T16:51:43.451144+00:00",
   "expected_interval_minutes": 15,
-  "new_items_this_run": 0,
+  "new_items_this_run": 3,
   "sources": [
     {
       "source_id": "holguin-history",
       "trader": "Alfredo Holguin",
       "url": "https://holguintrades.com/stats/trade-history",
-      "checked_utc": "2026-12-14T23:16:42.114564+00:00",
+      "checked_utc": "2026-12-15T16:51:43.451144+00:00",
       "note": "Public history availability only. No trade data copied: source terms restrict storage without consent. Live SMS access is not connected.",
       "status": "available",
       "items_returned": 0
@@ -17,7 +17,7 @@
       "source_id": "carter-rss",
       "trader": "John Carter",
       "url": "https://www.simplertrading.com/feed/",
-      "checked_utc": "2026-12-14T23:16:42.114564+00:00",
+      "checked_utc": "2026-12-15T16:51:43.451144+00:00",
       "note": "Official team publication feed. Items are not attributed to Carter unless explicitly authored by him; not a live trade service.",
       "status": "empty",
       "items_returned": 0
@@ -26,7 +26,7 @@
       "source_id": "carter-blog",
       "trader": "John Carter",
       "url": "https://www.simplertrading.com/blog",
-      "checked_utc": "2026-12-14T23:16:42.114564+00:00",
+      "checked_utc": "2026-12-15T16:51:43.451144+00:00",
       "note": "Official team article links. Education and research only; team articles are not Carter trade executions.",
       "status": "ok",
       "items_returned": 17
@@ -35,7 +35,7 @@
       "source_id": "saliba-news",
       "trader": "Tony Saliba",
       "url": "https://www.liquidmercury.com/news/rss.xml",
-      "checked_utc": "2026-12-14T23:16:42.114564+00:00",
+      "checked_utc": "2026-12-15T16:51:43.451144+00:00",
       "note": "Official company news metadata, not Saliba personal trades.",
       "status": "ok",
       "items_returned": 50
@@ -44,7 +44,7 @@
       "source_id": "sosnoff-appearances",
       "trader": "Tom Sosnoff",
       "url": "https://www.moneyshow.com/expert/e9e385ec29154496a19c8490b9fad291/",
-      "checked_utc": "2026-12-14T23:16:42.114564+00:00",
+      "checked_utc": "2026-12-15T16:51:43.451144+00:00",
       "note": "Public appearance links, not a current live trade feed. Undated videos stay undated.",
       "status": "ok",
       "items_returned": 4
@@ -53,7 +53,7 @@
       "source_id": "bruce-free-updates",
       "trader": "Bruce Marshall",
       "url": "https://www.simplertrading.com/daily/options-free",
-      "checked_utc": "2026-12-14T23:16:42.114564+00:00",
+      "checked_utc": "2026-12-15T16:51:43.451144+00:00",
       "note": "Official team free-video links; author attribution is not established by this listing. Not Bruce personal executions or holdings.",
       "status": "ok",
       "items_returned": 10
@@ -62,14 +62,55 @@
       "source_id": "cnbc-club-rss",
       "trader": "CNBC Investing Club",
       "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-      "checked_utc": "2026-12-14T23:16:42.114564+00:00",
+      "checked_utc": "2026-12-15T16:51:43.451144+00:00",
       "note": "Official CNBC RSS filtered to Investing Club. May be access-blocked. Full Trust portfolio is a member feature; no bypass.",
-      "status": "error",
-      "items_returned": 0,
-      "error": "HTTPError: source unavailable or format/access changed"
+      "status": "ok",
+      "items_returned": 2
     }
   ],
   "items": [
+    {
+      "id": "01dc48a1ec7ff0b9ae35cb5a",
+      "source_id": "bruce-free-updates",
+      "trader": "Bruce Marshall",
+      "source_url": "https://www.simplertrading.com/daily/options-free/apple-is-breaking-the-nasdaq-heres-where-it-goes-next",
+      "title": "Apple Is Breaking The Nasdaq: Here's Where It Goes Next",
+      "published_utc": null,
+      "author": null,
+      "classification": "PUBLICATION / NOT A TRADE ALERT",
+      "copy_ready": false,
+      "first_seen_utc": "2026-12-15T16:51:43.451144+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
+      "baseline": false
+    },
+    {
+      "id": "7b5782753516be573e12fca0",
+      "source_id": "cnbc-club-rss",
+      "trader": "CNBC Investing Club",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+      "title": "What is P-256 \u2014 and why are banks, governments and Big Tech on high alert",
+      "published_utc": "2026-12-14T18:18:13+00:00",
+      "author": null,
+      "classification": "PUBLICATION / NOT A TRADE ALERT",
+      "copy_ready": false,
+      "first_seen_utc": "2026-12-15T16:51:43.451144+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
+      "baseline": false
+    },
+    {
+      "id": "02cc3a79710e7d2bb916cf0c",
+      "source_id": "cnbc-club-rss",
+      "trader": "CNBC Investing Club",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+      "title": "Jim Cramer says these are two stocks to buy for your kids",
+      "published_utc": "2026-12-14T16:57:26+00:00",
+      "author": null,
+      "classification": "PUBLICATION / NOT A TRADE ALERT",
+      "copy_ready": false,
+      "first_seen_utc": "2026-12-15T16:51:43.451144+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
+      "baseline": false
+    },
     {
       "id": "f1cebcf5c50edf47b035a821",
       "source_id": "bruce-free-updates",
@@ -81,7 +122,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-12-12T09:22:47.402544+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": false
     },
     {
@@ -95,7 +136,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-12-11T01:55:16.725056+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": false
     },
     {
@@ -109,7 +150,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-12-10T08:23:20.897333+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": false
     },
     {
@@ -123,7 +164,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-12-09T05:32:35.897087+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": false
     },
     {
@@ -137,7 +178,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-12-07T23:44:55.515236+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": false
     },
     {
@@ -165,7 +206,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-12-04T22:46:29.349399+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": false
     },
     {
@@ -179,7 +220,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-12-04T06:59:55.000702+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": false
     },
     {
@@ -193,7 +234,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-12-03T09:29:32.658444+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": false
     },
     {
@@ -207,7 +248,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-12-02T07:51:10.506604+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": false
     },
     {
@@ -795,7 +836,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -809,7 +850,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -823,7 +864,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -837,7 +878,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -851,7 +892,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -865,7 +906,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -879,7 +920,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -893,7 +934,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -907,7 +948,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -921,7 +962,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -935,7 +976,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -949,7 +990,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -963,7 +1004,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -977,7 +1018,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -991,7 +1032,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1005,7 +1046,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1019,7 +1060,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1033,7 +1074,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1047,7 +1088,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1061,7 +1102,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1075,7 +1116,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1089,7 +1130,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1103,7 +1144,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1117,7 +1158,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1131,7 +1172,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1145,7 +1186,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1159,7 +1200,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1173,7 +1214,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1187,7 +1228,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1201,7 +1242,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1215,7 +1256,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1229,7 +1270,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1243,7 +1284,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1257,7 +1298,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1271,7 +1312,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1285,7 +1326,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1299,7 +1340,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1313,7 +1354,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1327,7 +1368,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1341,7 +1382,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1355,7 +1396,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1369,7 +1410,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1383,7 +1424,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1397,7 +1438,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1411,7 +1452,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1425,7 +1466,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1439,7 +1480,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1453,7 +1494,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1467,7 +1508,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1481,7 +1522,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1495,7 +1536,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1509,7 +1550,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1523,7 +1564,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1537,7 +1578,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1551,7 +1592,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1565,7 +1606,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1579,7 +1620,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1593,7 +1634,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1607,7 +1648,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1621,7 +1662,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1635,7 +1676,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1649,7 +1690,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1663,7 +1704,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1677,7 +1718,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1691,7 +1732,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1705,7 +1746,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1719,7 +1760,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1733,7 +1774,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1747,7 +1788,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1761,7 +1802,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
@@ -1775,7 +1816,7 @@
       "classification": "PUBLICATION / NOT A TRADE ALERT",
       "copy_ready": false,
       "first_seen_utc": "2026-10-25T12:51:47.254948+00:00",
-      "last_seen_utc": "2026-12-14T23:16:42.114564+00:00",
+      "last_seen_utc": "2026-12-15T16:51:43.451144+00:00",
       "baseline": true
     },
     {
